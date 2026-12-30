@@ -1,4 +1,4 @@
-import { ArrowDown, Download } from "lucide-react";
+import { ArrowDown, FileText } from "lucide-react";
 
 import { Reveal } from "@/components/reveal";
 import { HeroFade } from "@/components/scroll-fx";
@@ -23,7 +23,7 @@ export function Hero() {
       <HeroFade className="mx-auto flex min-h-[calc(100svh-4rem)] max-w-5xl flex-col justify-center px-5 py-20">
         <Reveal>
           <p className="mb-5 font-mono text-sm text-accent">
-            {profile.role}
+            {profile.role} · {profile.location}
           </p>
         </Reveal>
         <Reveal delay={0.1}>
@@ -44,8 +44,9 @@ export function Hero() {
           </Button>
           {profile.resumeUrl && (
             <Button asChild variant="outline">
-              <a href={profile.resumeUrl} download>
-                <Download /> {site.hero.resumeLabel}
+              <a href={profile.resumeUrl} target="_blank" rel="noopener noreferrer">
+                <FileText /> {site.hero.resumeLabel}
+                <span className="sr-only"> (opens in new tab)</span>
               </a>
             </Button>
           )}

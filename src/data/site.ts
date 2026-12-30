@@ -25,10 +25,10 @@ export const site = {
   hero: {
     // Point href at any section id, or any URL.
     primaryCta: { label: "View projects", href: "#projects" },
-    resumeLabel: "Download CV",
+    resumeLabel: "View resume",
   },
 
-  experience: { resumeLabel: "Download resume" },
+  experience: { resumeLabel: "View resume" },
 
   contact: { heading: "Let's build something" },
 };

@@ -1,4 +1,4 @@
-import { Download } from "lucide-react";
+import { FileText } from "lucide-react";
 
 import { Reveal } from "@/components/reveal";
 import { Section } from "@/components/section";
@@ -23,6 +23,10 @@ export function Experience() {
               <h3 className="mt-1 text-xl font-semibold tracking-tight">
                 {job.role} <span className="text-accent">@</span> {job.company}
               </h3>
+              <p className="mt-1 text-sm text-muted">
+                <span className="font-mono text-accent">Domain:</span>{" "}
+                {job.domain}
+              </p>
               <ul className="mt-3 list-disc space-y-1 pl-5 text-muted marker:text-accent">
                 {job.points.map((p) => (
                   <li key={p}>{p}</li>
@@ -35,8 +39,9 @@ export function Experience() {
       {profile.resumeUrl && (
         <Reveal className="mt-12">
           <Button asChild variant="outline">
-            <a href={profile.resumeUrl} download>
-              <Download /> {site.experience.resumeLabel}
+            <a href={profile.resumeUrl} target="_blank" rel="noopener noreferrer">
+              <FileText /> {site.experience.resumeLabel}
+              <span className="sr-only"> (opens in new tab)</span>
             </a>
           </Button>
         </Reveal>

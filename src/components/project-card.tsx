@@ -7,18 +7,19 @@ import { Card, CardContent } from "@/components/ui/card";
 import type { Project } from "@/data/projects";
 
 export function ProjectCard({ project }: { project: Project }) {
-  const { title, description, tech, image, liveUrl, repoUrl } = project;
+  const { title, description, tech, image, imageFit, liveUrl, repoUrl } =
+    project;
 
   return (
     <Card className="group h-full transition-transform duration-300 hover:-translate-y-1 hover:border-accent/60">
-      <div className="relative aspect-video w-full overflow-hidden bg-gradient-to-br from-accent/25 via-card to-background">
+      <div className="relative aspect-[4/3] w-full overflow-hidden bg-gradient-to-br from-accent/25 via-card to-background">
         {image && (
           <Image
             src={image}
             alt={`${title} screenshot`}
             fill
             sizes="(min-width: 1024px) 320px, (min-width: 768px) 45vw, 100vw"
-            className="object-cover"
+            className={imageFit === "contain" ? "object-contain" : "object-cover"}
           />
         )}
       </div>

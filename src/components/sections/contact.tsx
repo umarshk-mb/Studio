@@ -21,7 +21,7 @@ export function Contact() {
               </a>
             </Button>
             {profile.socials.map((s) => (
-              <Button key={s.label} asChild variant="ghost">
+              <Button key={s.label} asChild variant="outline">
                 <a href={s.href} target="_blank" rel="noopener noreferrer">
                   {s.label}
                   <span className="sr-only"> (opens in new tab)</span>

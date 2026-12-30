@@ -1,24 +1,63 @@
-// Placeholder content. Replace every value before you deploy.
 export const profile = {
-  name: "Your Name",
+  name: "Mohammed Umer",
   role: "Software Engineer",
-  headline: "I build fast, reliable software that people enjoy using.",
+  location: "Bengaluru, India",
+  headline: "I build fast, reliable interfaces for products people trust.",
   intro:
-    "Short pitch: what you build, the stack you love, and the kind of problems you want to solve.",
+    "Angular and TypeScript engineer. I have shipped UI for a sports platform with 22M+ daily active users and for an institutional digital asset custody platform.",
   about: [
-    "Write two or three short paragraphs about yourself. Say what you do, how you work, and what you care about.",
-    "Mention one or two things outside work. It makes the page feel human.",
+    "I am a software engineer who loves writing quality code and is always curious to learn more. I started in 2022 and work mostly with Angular, React, TypeScript and NgRx. I care about clean state, reusable components and pages that stay fast.",
+    "I began on a large sports product used in the US, UK and Europe. Today I build secure transaction flows for digital asset custody. Both jobs taught me the same thing: small details matter when many people depend on your code.",
+    "I like profiling slow screens, writing clear docs, and reviewing code with teammates.",
   ],
   skills: {
-    Languages: ["TypeScript", "JavaScript", "Python"],
-    Frontend: ["React", "Next.js", "Tailwind CSS"],
-    "Backend & Tools": ["Node.js", "PostgreSQL", "Docker", "Git"],
+    Frontend: [
+      "Data Structures",
+      "Angular",
+      "React",
+      "TypeScript",
+      "JavaScript (ES6+)",
+      "NgRx",
+      "RxJS",
+      "HTML",
+      "CSS / SCSS",
+      "ShadCn",
+      "Tailwind CSS",
+      "Storybook",
+    ],
+    Backend: [
+      "Node.js",
+      "Express",
+      "Python",
+      "REST APIs",
+    ],
+    "Testing & Tooling": [
+      "Jest",
+      "Jasmine",
+      "Git",
+      "GitLab",
+      "CI/CD",
+      "NX Monorepo",
+      "Chrome DevTools",
+      "Redux DevTools",
+    ],
+    "Also Used": ["Agile / Scrum", "Sitecore", "Kibana", "Jira"],
   } as Record<string, string[]>,
-  email: "you@example.com",
-  // Put your PDF in /public and set this to "/resume.pdf". Leave empty to hide the button.
-  resumeUrl: "",
+  education: {
+    school: "Anjuman Institute of Technology and Management",
+    degree: "B.E. in Computer Science (VTU)",
+    period: "2018 – 2022",
+  },
+  achievements: [
+    "Champion Managerial Award at Ivy Comptech for the Reward Tokens redesign.",
+    "Finalist among 100+ participants in an internal quiz competition.",
+  ],
+  email: "imumarcse@gmail.com",
+  // PDF lives in /public. Replace public/resume.pdf to update it. Set resumeUrl to "" to hide the buttons.
+  // The buttons open the PDF in a new tab. Visitors download it from the browser's viewer.
+  resumeUrl: "/resume.pdf",
   socials: [
-    { label: "GitHub", href: "https://github.com/your-handle" },
-    { label: "LinkedIn", href: "https://www.linkedin.com/in/your-handle" },
+    { label: "GitHub", href: "https://github.com/umarshk-mb" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/umar-mb" },
   ],
 };
